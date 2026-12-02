@@ -1,24 +1,13 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-12-02",
  "source": "Fandom FGO Wiki (Event List (US)/Upcoming Events) + Atlas Academy",
  "anchor": {
-  "id": 80494,
-  "name": "Smash! Mystery House Crafters - Star Miner and the Wings of Dawn"
+  "id": 80509,
+  "name": "Recollection Quest"
  },
- "jpDate": "2024-11-13",
+ "jpDate": "2024-12-01",
  "lagDays": 730,
  "steps": [
-  {
-   "jp": "2024-12-01",
-   "n": "Recollection Quest",
-   "t": "evento",
-   "s": "",
-   "d": 10,
-   "a": 2,
-   "b": 2,
-   "k": 0,
-   "id": "e80509"
-  },
   {
    "jp": "2024-12-11",
    "n": "Christmas 2026",
@@ -3795,5 +3784,5 @@
    "id": "w:2026gudaguda_pu4"
   }
  ],
- "version": "4d489a540db1"
+ "version": "579cdf267e81"
 }
